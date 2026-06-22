@@ -1,0 +1,17 @@
+<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>إرسال الأموال</title><link rel="stylesheet" href="main.css"></head><body><div class="app">
+<aside class="sidebar">
+  <div class="brand"><span class="brand-mark">M</span> MyWallet</div>
+  <nav class="nav">
+    <a href="dashboard.html">الرئيسية</a><a href="send-money.html">إرسال الأموال</a>
+    <a href="receive-money.html">استقبال الأموال</a><a href="transactions.html">المعاملات</a>
+    <a href="notifications.html">الإشعارات</a><a href="profile.html">الملف الشخصي</a>
+    <a href="#" data-logout>تسجيل الخروج</a>
+  </nav>
+</aside>
+<main class="main">
+<header class="topbar"><div><h2 class="page-title">إرسال الأموال</h2></div><div class="top-actions"><button class="icon-btn" data-lang-toggle>AR</button><button class="icon-btn" data-theme-toggle>◐</button></div></header>
+
+<section class="card" style="max-width:650px"><form id="sendForm"><div id="alert" class="alert"></div><div class="form-group"><label>رقم محفظة المستلم</label><input class="input" name="receiverWalletId" required placeholder="مثال: MW12345678ABCD"></div><div class="form-group"><label>المبلغ</label><input class="input" name="amount" type="number" min="0.01" step="0.01" required></div><div class="form-group"><label>ملاحظة اختيارية</label><textarea class="input" name="note" maxlength="250"></textarea></div><div class="card" style="background:var(--bg);box-shadow:none"><strong>مراجعة العملية</strong><p class="muted">سيتم تنفيذ التحويل بأمان عبر Firebase Cloud Function، ولن يتم تعديل الرصيد من المتصفح.</p></div><button class="btn btn-primary btn-block" type="submit">إرسال الأموال</button></form></section>
+</main></div>
+<nav class="mobile-nav"><a href="dashboard.html">الرئيسية</a><a href="transactions.html">المعاملات</a><a href="send-money.html">إرسال</a><a href="notifications.html">الإشعارات</a><a href="profile.html">حسابي</a></nav>
+<script type="module" src="send.js"></script></body></html>

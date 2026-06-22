@@ -1,0 +1,17 @@
+<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>استقبال الأموال</title><link rel="stylesheet" href="main.css"></head><body><div class="app">
+<aside class="sidebar">
+  <div class="brand"><span class="brand-mark">M</span> MyWallet</div>
+  <nav class="nav">
+    <a href="dashboard.html">الرئيسية</a><a href="send-money.html">إرسال الأموال</a>
+    <a href="receive-money.html">استقبال الأموال</a><a href="transactions.html">المعاملات</a>
+    <a href="notifications.html">الإشعارات</a><a href="profile.html">الملف الشخصي</a>
+    <a href="#" data-logout>تسجيل الخروج</a>
+  </nav>
+</aside>
+<main class="main">
+<header class="topbar"><div><h2 class="page-title">استقبال الأموال</h2></div><div class="top-actions"><button class="icon-btn" data-lang-toggle>AR</button><button class="icon-btn" data-theme-toggle>◐</button></div></header>
+
+<section class="card" style="max-width:650px;text-align:center"><img id="qr" class="qr-box" alt="QR code"><h2 id="receiveName">—</h2><p>رقم المحفظة: <strong id="receiveWallet">—</strong></p><p>البريد: <strong id="receiveEmail">—</strong></p><div class="row" style="justify-content:center;flex-wrap:wrap"><button class="btn btn-primary" id="copyWallet">نسخ رقم المحفظة</button><button class="btn btn-light" id="shareDetails">مشاركة التفاصيل</button></div></section>
+</main></div>
+<nav class="mobile-nav"><a href="dashboard.html">الرئيسية</a><a href="transactions.html">المعاملات</a><a href="send-money.html">إرسال</a><a href="notifications.html">الإشعارات</a><a href="profile.html">حسابي</a></nav>
+<script type="module" src="receive.js"></script></body></html>

@@ -1,0 +1,17 @@
+<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>الملف الشخصي</title><link rel="stylesheet" href="main.css"></head><body><div class="app">
+<aside class="sidebar">
+  <div class="brand"><span class="brand-mark">M</span> MyWallet</div>
+  <nav class="nav">
+    <a href="dashboard.html">الرئيسية</a><a href="send-money.html">إرسال الأموال</a>
+    <a href="receive-money.html">استقبال الأموال</a><a href="transactions.html">المعاملات</a>
+    <a href="notifications.html">الإشعارات</a><a href="profile.html">الملف الشخصي</a>
+    <a href="#" data-logout>تسجيل الخروج</a>
+  </nav>
+</aside>
+<main class="main">
+<header class="topbar"><div><h2 class="page-title">الملف الشخصي</h2></div><div class="top-actions"><button class="icon-btn" data-lang-toggle>AR</button><button class="icon-btn" data-theme-toggle>◐</button></div></header>
+
+<section class="card" style="max-width:760px"><form id="profileForm"><div id="alert" class="alert"></div><div class="row"><img class="profile-photo" id="photo" src="avatar.svg" alt="الصورة الشخصية"><div><label class="btn btn-light">اختيار صورة<input id="profileImage" type="file" accept="image/png,image/jpeg,image/webp" hidden></label><p class="muted">PNG أو JPG أو WebP، بحد أقصى 5MB.</p></div></div><div class="grid grid-2"><div class="form-group"><label>الاسم الكامل</label><input class="input" id="fullName" required></div><div class="form-group"><label>رقم الهاتف</label><input class="input" id="phoneNumber"></div><div class="form-group"><label>البريد الإلكتروني</label><input class="input" id="email" disabled></div><div class="form-group"><label>رقم المحفظة</label><input class="input" id="walletId" disabled></div></div><button class="btn btn-primary" type="submit">حفظ التغييرات</button></form></section>
+</main></div>
+<nav class="mobile-nav"><a href="dashboard.html">الرئيسية</a><a href="transactions.html">المعاملات</a><a href="send-money.html">إرسال</a><a href="notifications.html">الإشعارات</a><a href="profile.html">حسابي</a></nav>
+<script type="module" src="profile.js"></script></body></html>

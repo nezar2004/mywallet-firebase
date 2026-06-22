@@ -1,0 +1,16 @@
+<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>لوحة التحكم</title><link rel="stylesheet" href="main.css"></head>
+<body><div class="app">
+<aside class="sidebar">
+  <div class="brand"><span class="brand-mark">M</span> MyWallet</div>
+  <nav class="nav">
+    <a href="dashboard.html">الرئيسية</a><a href="send-money.html">إرسال الأموال</a>
+    <a href="receive-money.html">استقبال الأموال</a><a href="transactions.html">المعاملات</a>
+    <a href="notifications.html">الإشعارات</a><a href="profile.html">الملف الشخصي</a>
+    <a href="#" data-logout>تسجيل الخروج</a>
+  </nav>
+</aside>
+<main class="main">
+<header class="topbar"><div><h2 class="page-title">مرحبًا، <span id='userName'>...</span></h2></div><div class="top-actions"><button class="icon-btn" data-lang-toggle>AR</button><button class="icon-btn" data-theme-toggle>◐</button></div></header>
+<section class="grid grid-2"><article class="card wallet-card"><div>الرصيد المتاح</div><div class="balance" id="balance">0.00 د.أ</div><div class="wallet-meta"><div><small>رقم المحفظة</small><strong id="walletId" style="display:block">—</strong></div><div><small>الرصيد المعلّق</small><strong id="pending" style="display:block">0.00 د.أ</strong></div></div></article><section class="grid grid-2"><article class="card stat"><div><span class="muted">إجمالي المستلم</span><strong class="positive" id="received">0.00 د.أ</strong></div><span style="font-size:32px">↓</span></article><article class="card stat"><div><span class="muted">إجمالي المرسل</span><strong class="negative" id="sent">0.00 د.أ</strong></div><span style="font-size:32px">↑</span></article><article class="card"><span class="muted">حالة التحقق</span><h3 id="verification">—</h3></article><article class="card"><span class="muted">الحماية</span><h3>Firebase Auth ✓</h3></article></section></section><h2 style="margin-top:26px">إجراءات سريعة</h2><section class="quick-actions"><a class="quick-action" href="send-money.html"><span>↑</span>إرسال</a><a class="quick-action" href="receive-money.html"><span>↓</span>استقبال</a><a class="quick-action" href="transactions.html"><span>↔</span>المعاملات</a><a class="quick-action" href="notifications.html"><span>🔔</span>الإشعارات</a><a class="quick-action" href="profile.html"><span>👤</span>حسابي</a></section><section class="card" style="margin-top:24px"><h2>أحدث المعاملات</h2><div class="list" id="recentTransactions"></div></section></main></div>
+<nav class="mobile-nav"><a href="dashboard.html">الرئيسية</a><a href="transactions.html">المعاملات</a><a href="send-money.html">إرسال</a><a href="notifications.html">الإشعارات</a><a href="profile.html">حسابي</a></nav>
+<script type="module" src="dashboard.js"></script></body></html>
